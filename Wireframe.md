@@ -1,0 +1,7 @@
+![Home Page](https://i.imgur.com/Zl3vStf.png)
+![Restaurant](https://i.imgur.com/VnfNJJe.png)
+![Restaurant Detail](https://i.imgur.com/RdwOtA6.png)
+![Recipe Detail](https://i.imgur.com/QYuJgtU.png)
+![Reviews](https://i.imgur.com/9F6ACOi.png)
+![Cuisines](https://i.imgur.com/mqIGRpZ.png)
+![Search](https://i.imgur.com/mqIGRpZ.png)
