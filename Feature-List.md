@@ -22,10 +22,10 @@
 
 ## Cuisine Management
 - **Create Cuisine**: Allow users to create a new category for organizing recipes.
-- **View All Cuisines**: Allow users to see a list of all categories.
-- **View Cuisine Details**: Allow users to see the details of a specific category.
-- **Edit Cuisine**: Allow users to update the information of an existing category.
-- **Delete Cuisine**: Allow users to delete a category.
+- **View All Cuisines**: Allow users to see a list of all Cuisines.
+- **View Cuisine Details**: Allow users to see the details of a specific Cuisine.
+- **Edit Cuisine**: Allow users to update the information of an existing Cuisine.
+- **Delete Cuisine**: Allow users to delete a Cuisine.
 
 ## Review Management
 - **Add Review**: Allow users to add reviews to recipes and restaurants, including a rating.
