@@ -4,4 +4,4 @@
 ![Recipe Detail](https://i.imgur.com/QYuJgtU.png)
 ![Reviews](https://i.imgur.com/9F6ACOi.png)
 ![Cuisines](https://i.imgur.com/mqIGRpZ.png)
-![Search](https://i.imgur.com/mqIGRpZ.png)
+![Search](https://i.imgur.com/qCIDH5o.png)
