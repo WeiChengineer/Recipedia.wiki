@@ -9,7 +9,6 @@
 - **Read Restaurant**: As a user, I want to view details of a specific restaurant.
 - **Read All Restaurants**: As a user, I want to view a list of all restaurants.
 - **Update Restaurant**: As a user, I want to edit restaurant information.
-- **Delete Restaurant**: As a user, I want to delete a restaurant.
 
 ### Recipe Management
 - **Create Recipe**: As a user, I want to add new recipes with ingredients and steps.
@@ -23,7 +22,6 @@
 - **Read Cuisine**: As a user, I want to view details of a specific Cuisines.
 - **Read All Cuisines**: As a user, I want to view a list of all Cuisines.
 - **Update Cuisine**: As a user, I want to edit Cuisine information.
-- **Delete Cuisine**: As a user, I want to delete a Cuisine.
 
 ### Review Management
 - **Create Review**: As a user, I want to add reviews to recipes and restaurants.
