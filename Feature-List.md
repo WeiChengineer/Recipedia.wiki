@@ -11,7 +11,7 @@
 - **View All Restaurants**: Allow users to see a list of all restaurants.
 - **View Restaurant Details**: Allow users to see the details of a specific restaurant.
 - **Edit Restaurant**: Allow users to update the information of an existing restaurant.
-- **Delete Restaurant**: Allow users to delete a restaurant.
+- **Delete Restaurant**: Users will NOT be allowed to delete a restaurant.
 
 ## Recipe Management
 - **Create Recipe**: Allow users to add a new recipe with details like name, restaurant (linked to Restaurant entry), ingredients, steps, notes, and tags.
@@ -22,10 +22,10 @@
 
 ## Cuisine Management
 - **Create Cuisine**: Allow users to create a new category for organizing recipes.
-- **View All Cuisines**: Allow users to see a list of all Cuisines.
-- **View Cuisine Details**: Allow users to see the details of a specific Cuisine.
-- **Edit Cuisine**: Allow users to update the information of an existing Cuisine.
-- **Delete Cuisine**: Allow users to delete a Cuisine.
+- **View All Cuisines**: Allow users to see a list of all cuisines.
+- **View Cuisine Details**: Allow users to see the details of a specific cuisine.
+- **Edit Cuisine**: Allow users to update the information of an existing cuisine.
+- **Delete Cuisine**: Users will NOT be allowed to delete a cuisine.
 
 ## Review Management
 - **Add Review**: Allow users to add reviews to recipes and restaurants, including a rating.
