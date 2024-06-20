@@ -18,12 +18,12 @@
 - **Update Recipe**: As a user, I want to edit my recipes.
 - **Delete Recipe**: As a user, I want to delete a recipe.
 
-### Category Management
-- **Create Category**: As a user, I want to create categories for my recipes.
-- **Read Category**: As a user, I want to view details of a specific category.
-- **Read All Categories**: As a user, I want to view a list of all categories.
-- **Update Category**: As a user, I want to edit category information.
-- **Delete Category**: As a user, I want to delete a category.
+### Cuisine Management
+- **Create Cuisine**: As a user, I want to create a Cuisine for my recipes.
+- **Read Cuisine**: As a user, I want to view details of a specific Cuisines.
+- **Read All Cuisines**: As a user, I want to view a list of all Cuisines.
+- **Update Cuisine**: As a user, I want to edit Cuisine information.
+- **Delete Cuisine**: As a user, I want to delete a Cuisine.
 
 ### Review Management
 - **Create Review**: As a user, I want to add reviews to recipes and restaurants.
